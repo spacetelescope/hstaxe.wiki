@@ -53,7 +53,7 @@ Create an annotated tag with a name that matches your intended release and a use
 
 ## Test your package against the pypi test server
 
-Before proceeding, you will need to `pip install twine pep517`. You will also need to make sure that you have an account on test as well as pypi to do the release afterwards, as well as maintainer rights.
+Before proceeding, you will need to `pip install twine build`. You will also need to make sure that you have an account on test as well as pypi to do the release afterwards, as well as maintainer rights.
 
 Checkout the release tag, clean the directory, and make sure umask and permissions are set correctly:
 
@@ -65,8 +65,7 @@ Checkout the release tag, clean the directory, and make sure umask and permissio
 
 Check the package setup and create the package sdist and wheel:
 
-    $ python -m pep517.check .
-    $ python -m pep517.build .
+    $ python -m build --sdist --wheel
 
 Upload the package to PyPi's test server:
 
